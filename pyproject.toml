@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lerobot_robot_tm12"
+version = "0.1.0"
+description = "LeRobot plugin for the Techman TM12 robot arm"
+requires-python = ">=3.10"
+dependencies = [
+    "lerobot",
+    "techmanpy",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lerobot_robot_tm12*"]
