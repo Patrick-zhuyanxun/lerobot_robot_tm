@@ -20,6 +20,6 @@ class TM12KeyboardConfig(TeleoperatorConfig):
     Exit     : ESC
     """
 
-    joint_step_deg: float = 2.0   # degrees per keypress
-    gripper_step_mm: float = 2.0
+    joint_step_deg: float = 1.0   # degrees per keypress
+    gripper_step_mm: float = 8.0
     include_gripper: bool = True

@@ -42,7 +42,7 @@ import serial
 GAP_OFFSET: float = 13.1          # mm
 MOTOR_OFFSET: float = 2.44        # degrees: motor = logical + MOTOR_OFFSET
 
-OPEN_ANGLE: float = 45.0          # logical degrees  (most open)   — matches .ino openAngle
+OPEN_ANGLE: float = 40.0          # logical degrees  (most open)   — matches .ino openAngle
 CLOSED_ANGLE_MAX: float = 80.0    # logical degrees  (most closed) — matches .ino closedAngleMax
 
 # Force model
